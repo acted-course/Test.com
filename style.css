@@ -1,0 +1,26 @@
+/* সাধারণ অবস্থা (Light Mode) */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* হালকা ছাই রং */
+    color: #333; /* কালো লেখা */
+    text-align: center;
+    padding-top: 100px;
+    transition: 0.5s; /* রং বদলানোর সময় স্মুথ ভাব আনবে */
+}
+
+/* বাটন ডিজাইন */
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* ডার্ক মোড ক্লাস (এটি জাভাস্ক্রিপ্ট দিয়ে অন করা হবে) */
+.dark-mode {
+    background-color: #222; /* গাঢ় কালো ব্যাকগ্রাউন্ড */
+    color: #fff; /* সাদা লেখা */
+}
